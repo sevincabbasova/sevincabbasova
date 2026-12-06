@@ -1,6 +1,6 @@
 # Hi, I'm Sevinj! 👋
 
-### Cybersecurity Student | Aspiring BI Engineer | Data Analytics | AI
+### Aspiring BI Engineer | Data Analytics | AI
 
 I'm a Cybersecurity student at Azerbaijan University of Architecture and Construction, interested in Business Intelligence, Data Analytics, and Artificial Intelligence.
 
